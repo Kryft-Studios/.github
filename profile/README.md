@@ -19,6 +19,13 @@
 |**@agpu/bindings**|A wrapper over WebGPU for modularity.|🟡 Beta|
 |**@agpu/utils**|A utility library specifically for andromeda-gpu.|🟡 Beta|
 |**@agpu/helpers**|Types, functions and other primitives generally used in @agpu|🟢 Active|
+|~~**bloxd-esm**~~|ESM Support for Bloxd|🔴 Deprecated|
+|**@cosmos-js/wgpu-id-array**|An array implementation for WebGPU Where the cpu index doesnt match with gpu index|🟢 Active|
+|**@cosmos-js/wgpu-slot-array**|An array implementation for WebGPU Where the cpu index matches with gpu index|🟢 Active|
+|**@cosmos-js/wgpu-texture-registry**|An standard texture registry implementation for webgpu|🟢 Active|
+|**@cosmos-js/wgpu-struct**|Internal helper for descripting structs in webgpu|🟢 Active|
+|**@cosmos-js/core**|A composable WebGPU framework designed for modern graphics applications.|🟡 Beta|
+|**@cosmos-js/cosmotic**|High level wrapper for webgpu that doesn't hide complexity|🔴 In the works|
 # License
 All briklab packages are **Apache 2.0** unless noted.
 
