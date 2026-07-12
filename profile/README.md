@@ -1,6 +1,6 @@
 
 # About Us
-**Kryft Studios** is a studios fueled with curiosity; We are the same organisation behind **briklab** (WIP) and **andromeda-gpu** (WIP)
+**Kryft Studios** is a studios fueled with curiosity; We are the same organisation behind **briklab**, **cosmos-js** (WIP), and **andromeda-gpu**
 
 
 # Our Tools
@@ -27,5 +27,5 @@
 |**@cosmos-js/core**|A composable WebGPU framework designed for modern graphics applications.|🟡 Beta|
 |**@cosmos-js/cosmotic**|High level wrapper for webgpu that doesn't hide complexity|🔴 In the works|
 # License
-All briklab packages are **Apache 2.0** unless noted.
+All packages are **Apache 2.0** unless noted.
 
